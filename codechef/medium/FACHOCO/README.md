@@ -77,7 +77,7 @@ Chef gives the box of $9$ to one child and the boxes of $4$ and $5$ to the other
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T15:18:25.199Z  
+**Submitted:** 2026-12-14T15:18:43.177Z  
 
 ```java
 import java.util.*;
