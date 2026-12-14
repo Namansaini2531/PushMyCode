@@ -77,7 +77,7 @@ Chef gives the box of $9$ to one child and the boxes of $4$ and $5$ to the other
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T15:18:43.177Z  
+**Submitted:** 2026-12-14T15:21:40.186Z  
 
 ```java
 import java.util.*;
@@ -89,7 +89,14 @@ class Codechef
 	public static void main (String[] args) throws java.lang.Exception
 	{
 		// your code goes here
-
+		Scanner sc = new Scanner(System.in);
+		
+		int a = sc.nextInt();
+		int b = sc.nextInt();
+		int c = sc.nextInt();
+		
+		if(a == b+c || b = a+c || c = a+b) System.out.println("YES");
+		else System.out.println("NO");
 	}
 }
 
