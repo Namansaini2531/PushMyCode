@@ -65,7 +65,7 @@ YES
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T15:33:08.992Z  
+**Submitted:** 2026-12-14T15:36:54.292Z  
 
 ```java
 import java.util.*;
@@ -91,6 +91,17 @@ class Codechef
 		    }
 		    
 		    Arrays.sort(arr);
+		    int rating = 1;
+		    boolean p = true;
+		    
+		    for(int i = 0; i < n; i++){
+		        if(arr[i] <= rating) rating++;
+		        else{
+		            p = false;
+		            break;
+		        }
+		    }
+		    System.out.println(p ? "YES" : "NO");
 		}
 	}
 }
