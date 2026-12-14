@@ -65,7 +65,7 @@ YES
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T15:28:56.997Z  
+**Submitted:** 2026-12-14T15:33:08.992Z  
 
 ```java
 import java.util.*;
@@ -77,7 +77,21 @@ class Codechef
 	public static void main (String[] args) throws java.lang.Exception
 	{
 		// your code goes here
-
+		Scanner sc = new Scanner(System.in);
+		
+		int t = sc.nextInt();
+		
+		while(t-- > 0){
+		    int n = sc.nextInt();
+		    
+		    int[] arr = new int[n];
+		    
+		    for(int i = 0; i < n; i++){
+		        arr[i] = sc.nextInt();
+		    }
+		    
+		    Arrays.sort(arr);
+		}
 	}
 }
 
