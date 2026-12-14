@@ -21,6 +21,17 @@ class Codechef
 		    }
 		    
 		    Arrays.sort(arr);
+		    int rating = 1;
+		    boolean p = true;
+		    
+		    for(int i = 0; i < n; i++){
+		        if(arr[i] <= rating) rating++;
+		        else{
+		            p = false;
+		            break;
+		        }
+		    }
+		    System.out.println(p ? "YES" : "NO");
 		}
 	}
 }
