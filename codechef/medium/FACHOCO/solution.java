@@ -13,7 +13,7 @@ class Codechef
 		int b = sc.nextInt();
 		int c = sc.nextInt();
 		
-		if(a == b+c || b = a+c || c = a+b) System.out.println("YES");
+		if(a == b+c || b == a+c || c == a+b) System.out.println("YES");
 		else System.out.println("NO");
 	}
 }
