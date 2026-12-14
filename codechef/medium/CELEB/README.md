@@ -101,7 +101,7 @@ The diagonal entries are $1$ but are  **ignored**. Persons $0$ and $1$ both know
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T15:38:57.316Z  
+**Submitted:** 2026-12-14T15:39:20.046Z  
 
 ```java
 import java.util.*;
@@ -134,9 +134,7 @@ public class Main {
                 continue;
             }
 
-            if (m[i].charAt(candidate) != '1' ||
-                m[candidate].charAt(i) != '0') {
-
+            if (m[i].charAt(candidate) != '1' || m[candidate].charAt(i) != '0') {
                 System.out.println(-1);
                 return;
             }
